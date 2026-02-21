@@ -1,0 +1,161 @@
+*{
+    width: 100%;
+}
+.dropdown-menu {
+    width: 10%;
+}
+.navbar-link {
+    width: 13%;
+    background-color: #AEEA94;
+}
+
+/* tambah buku dan laporan */
+.tambah {
+    width: 130px;
+    padding: 5px;
+}
+.table > tbody > tr > *{
+    vertical-align: middle;
+    font-size: small;
+    height: 10%;
+}
+.sampul {
+    height: 40px;
+    width: 40px;
+}
+.table > thead > tr > .tno {
+    width: 3%
+}
+.table > thead > tr > .tid {
+    width: 10%;
+}
+.table > thead > tr > .tgmb {
+    width: 12%;
+}
+.table > thead > tr > .tjb {
+    width: 20%;
+}
+.table > thead > tr > .tp {
+    width: 15%;
+}
+.table > tbody > tr > .tno {
+    width: 3%
+}
+.table > tbody > tr > .tid {
+    width: 10%;
+}
+.table > tbody > tr > .tgmb {
+    width: 13%;
+}
+.table > tbody > tr > .tjb {
+    width: 20%;
+}
+.table > tbody > tr > .tp {
+    width: 15%;
+}
+
+
+/* edit profil */
+table > tbody > tr > .tnama {
+    width: 20%;
+}
+
+table > tbody > tr > .t2 {
+    width: 6%;
+}
+
+table > tbody > tr > .tisi {
+    width: 50%;
+}
+
+table > thead > tr > .tgmbl {
+    width: 14%;
+}
+
+table > tbody > tr > .tgmbl {
+    width: 14%;
+}
+
+table > thead > tr > .tkbl{
+    width: 11.5%;
+}
+
+table > tbody > tr > .tkbl{
+    width: 11.5%;
+}
+
+table > thead > tr > .tjbl{
+    width: 16%;
+}
+
+table > tbody > tr > .tjbl{
+    width: 16%;
+}
+table > thead > tr > .tthl{
+    width: 14%;
+}
+
+table > tbody > tr > .tthl{
+    width: 14%;
+}
+table > thead > tr > .tpl{
+    width: 13%;
+}
+
+table > tbody > tr > .tpl{
+    width: 13%;
+}
+
+/* pengembalian buku */
+table > thead > tr > *{
+    vertical-align: middle;
+}
+table > thead > tr > .tidal {
+    width: 11%;
+}
+
+table > tbody > tr > .tidal {
+    width: 11%;
+}
+
+table > thead > tr > .tnal {
+    width: 15%;
+}
+
+table > tbody > tr > .tnal {
+    width: 15%;
+}
+.label {
+    width: 30%;
+    text-align: center;
+}
+.label1 {
+    width: 36%;
+    text-align: center;
+}
+.input {
+    width: 60%;
+}
+
+
+table > thead > tr > .tntl{
+    width: 10%;
+}
+
+table > tbody > tr > .tntl{
+    width: 10%;
+}
+table > thead > tr > .tjkl{
+    width: 10%;
+}
+
+table > tbody > tr > .tjkl{
+    width: 10%;
+}
+table > thead > tr > .trl{
+    width: 2%;
+}
+
+table > tbody > tr > .trl{
+    width: 2%;
+}
